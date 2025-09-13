@@ -1,0 +1,10 @@
+--- Your Order Summary ---
+Order Date: 2025-08-16 09:53:35
+--------------------------
+Item                        Qty   Unit Price    Discount  Total
+ Milk 1l             2   ₹40.00 ₹0.00    ₹80.00 
+--------------------------
+Subtotal: ₹80.00
+**Final Amount: ₹80.00**
+--------------------------
+Thank you for shopping with us!

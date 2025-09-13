@@ -1,0 +1,10 @@
+--- Your Order Summary ---
+Date & Time: 2025-08-26 06:17:01
+--------------------------
+ Milk 1l: 2 x ₹40.00 = ₹80.00
+Yogurt (5% OFF): 2 x ₹40.00 = ₹76.00
+Butter(250 g) (Buy 1 Get 1 Free): 2 x ₹55.00 = ₹55.00
+--------------------------
+Total before discount: ₹270.00
+Discount applied: -₹59.00
+**Final Amount: ₹211.00**

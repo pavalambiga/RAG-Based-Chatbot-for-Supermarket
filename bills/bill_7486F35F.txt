@@ -1,0 +1,8 @@
+--- Your Order Summary ---
+--------------------------
+ Milk 1l: 2 x ₹40.00 = ₹80.00
+--------------------------
+Total before discount: ₹80.00
+**Final Amount: ₹80.00**
+--------------------------
+Thank you for shopping with us!

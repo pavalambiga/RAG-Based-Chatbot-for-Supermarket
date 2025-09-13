@@ -1,0 +1,9 @@
+--- Your Order Summary ---
+Date & Time: 2025-08-26 13:31:07
+--------------------------
+Coffee Beans (10% OFF): 2 x ₹22.00 = ₹39.60
+ Milk 1l: 2 x ₹33.00 = ₹66.00
+--------------------------
+Total before discount: ₹110.00
+Discount applied: -₹4.40
+**Final Amount: ₹105.60**

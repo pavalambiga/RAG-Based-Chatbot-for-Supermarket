@@ -1,0 +1,7 @@
+--- Your Order Summary ---
+--------------------------
+ Milk 1l: 1 x ₹40.00 = ₹40.00
+Yogurt: 2 x ₹30.00 = ₹60.00
+--------------------------
+Total before discount: ₹100.00
+**Final Amount: ₹100.00**

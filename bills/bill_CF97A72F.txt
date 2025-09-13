@@ -1,0 +1,9 @@
+--- Your Order Summary ---
+Order Date: 2025-08-18 20:30:55
+--------------------------
+Yogurt: 2 x ₹30.00 = ₹60.00
+--------------------------
+Total before discount: ₹60.00
+**Final Amount: ₹60.00**
+--------------------------
+Thank you for shopping with us!

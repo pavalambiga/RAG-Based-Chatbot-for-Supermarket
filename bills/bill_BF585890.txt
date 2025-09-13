@@ -1,0 +1,6 @@
+--- Your Order Summary ---
+--------------------------
+Yogurt: 2 x ₹30.00 = ₹60.00
+--------------------------
+Total before discount: ₹60.00
+**Final Amount: ₹60.00**

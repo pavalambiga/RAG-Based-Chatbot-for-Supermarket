@@ -1,0 +1,11 @@
+--- Your Order Summary ---
+Order Date: 2025-08-18 21:19:42
+--------------------------
+Yogurt (5% OFF): 2 x ₹30.00 = ₹57.00
+Yogurt (5% OFF): 2 x ₹30.00 = ₹57.00
+--------------------------
+Total before discount: ₹120.00
+Discount applied: -₹6.00
+**Final Amount: ₹114.00**
+--------------------------
+Thank you for shopping with us!

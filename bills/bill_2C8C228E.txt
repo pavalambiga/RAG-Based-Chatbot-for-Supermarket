@@ -1,0 +1,8 @@
+--- Your Order Summary ---
+--------------------------
+Pasta: 1 x ₹110.00 = ₹110.00
+--------------------------
+Total before discount: ₹110.00
+**Final Amount: ₹110.00**
+--------------------------
+Thank you for shopping with us!

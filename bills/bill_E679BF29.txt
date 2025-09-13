@@ -1,0 +1,8 @@
+--- Your Order Summary ---
+Date: 18-08-2025 22:42:04
+--------------------------
+Daily Fresh Yogurt (5% OFF): 2 x ₹40.00 = ₹76.00
+--------------------------
+Total before discount: ₹80.00
+Discount applied: -₹4.00
+**Final Amount: ₹76.00**

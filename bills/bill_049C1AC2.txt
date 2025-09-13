@@ -1,0 +1,8 @@
+--- Your Order Summary ---
+Date & Time: 2025-08-19 09:26:38
+--------------------------
+Coffee Beans (10% OFF): 2 x ₹40.00 = ₹72.00
+--------------------------
+Total before discount: ₹80.00
+Discount applied: -₹8.00
+**Final Amount: ₹72.00**

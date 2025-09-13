@@ -1,0 +1,9 @@
+--- Your Order Summary ---
+Date & Time: 2025-08-26 06:09:59
+--------------------------
+Pasta: 2 x ₹110.00 = ₹220.00
+Butter(250 g) (Buy 1 Get 1 Free): 2 x ₹55.00 = ₹55.00
+--------------------------
+Total before discount: ₹330.00
+Discount applied: -₹55.00
+**Final Amount: ₹275.00**

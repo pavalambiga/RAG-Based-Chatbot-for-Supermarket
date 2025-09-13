@@ -1,0 +1,7 @@
+--- Your Order Summary ---
+--------------------------
+Coffee Beans (10% OFF): 1 x ₹9.99 = ₹8.99
+--------------------------
+Total before discount: ₹9.99
+Discount applied: -₹1.00
+**Final Amount: ₹8.99**
